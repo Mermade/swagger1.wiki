@@ -1,4 +1,3 @@
-# Known Deployments
 ## Service Providers and Infrastructure Providers ##
 * [3Scale Networks](http://3scale.net)
 * [Singly](https://singly.com)
