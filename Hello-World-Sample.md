@@ -122,15 +122,15 @@ To run this static sample, we'll provide you with two options.
 
 ### Serve the files on your 
 
-Fire up whichever web server you favor, and serve the two static files. For ease of use, we've provided you with the sample files [here]().
+Fire up whichever web server you favor, and serve the two static files. For ease of use, we've provided you with the sample files [here](https://github.com/wordnik/swagger-spec/tree/master/samples/helloworld/static).
 
 Once you have your web server up and running, go ahead and close [Swagger-UI](https://github.com/wordnik/swagger-ui). Follow the directions there on how to run it, and direct it at your `api-docs` file.
 
 ### Use the all-in-one package
 
 If you're familiar with [maven](http://maven.apache.org), we've provided you with an all-in-one package. This includes the static files, the Swagger-UI application and an instance of jetty to run it all together.
-Take a look [here]() and follow the instructions in the README.md.
+Take a look [here](https://github.com/wordnik/swagger-spec/tree/master/samples/helloworld/server) and follow the instructions in the README.md.
 
 ## What next?
 
-So you've finished this brief tutorial and hopefully have a better understanding of what Swagger is about. You can either go over the [full specification]() or go through any of the Swagger-related project listed [here]()
+So you've finished this brief tutorial and hopefully have a better understanding of what Swagger is about. You can either go over the [full specification](https://github.com/wordnik/swagger-spec/blob/master/versions/1.2.md) or go through any of the Swagger-related project listed [here](https://github.com/wordnik/swagger-spec#additional-libraries).
