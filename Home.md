@@ -1,6 +1,6 @@
 # What is Swagger?
 
-Swagger is a specification and complete framework implementation for describing, producing, 
+Swagger™  is a specification and complete framework implementation for describing, producing, 
 consuming, and visualizing RESTful web services.  The overarching goal of Swagger is to 
 enable client and documentation systems to update at the same pace as the server.  
 The documentation of methods, parameters and models can be tightly integrated into the 
