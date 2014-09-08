@@ -1,0 +1,32 @@
+## Service Providers and Infrastructure Providers ##
+* [3Scale Active Docs](http://3scale.net)
+* [Apigee Smartdocs](http://apigee.com/docs/developer-services/content/using-smartdocs-document-apis)
+* [SnapLogic SwaggerSnap](http://video.snaplogic.com/fL5g/the-snaplogic-swagger-snap/)
+* [SoapUI](http://smartbear.com/)
+* [Tibco API Exchange](http://www.tibco.com/products/automation/application-development/soa-governance/api-gateway)
+
+## Sites and Applications ##
+* [Marvel Comics Developer Portal](http://developer.marvel.com/docs#!/public/)
+* [Bitdango](https://bitdango.com/api)
+* [Kixeye](https://api.kixeye.com/api/v2/docs/)
+* [Callfire](https://www.callfire.com/api-documentation/rest/version/1.1)
+* [Banckle](http://banckle.com/) - [docs](http://chat.banckle.com/api/v2.0/)
+* [Catch Software](http://catchsoftware.com/)
+* [Elastic.io](http://www.elastic.io/)
+* [Bench Accounting](https://bench.co/)
+* [US Government](http://www.usa.gov/About/developer-resources/federal-agency-directory/interactivedoc.shtml)
+* [DreamFactory](http://www.dreamfactory.com/)
+* [NPR](https://api.composer.nprstations.org/v1/v1/api-docs/consumer)
+* [Sensr.net](https://sensr.net/)
+* [SubtleData](http://developers.subtledata.com/api/)
+* [API2Cart](https://api2cart.3scale.net/)
+* [GroupDocs](https://api.groupdocs.com/v2.0/spec/)
+* [Klout](http://www.klout.com)
+* [IGN](http://www.ign.com)
+* [Wordnik](http://developer.wordnik.com)
+* [the Rubicon Project](http://therubiconproject.com)
+* [Subledger](https://api.subledger.com)
+* [DreamFactory Services Platform&trade;](http://dreamfactorysoftware.github.io/)
+
+## Products ##
+* [Apache Apollo](http://activemq.apache.org/apollo/)
