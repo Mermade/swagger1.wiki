@@ -33,6 +33,7 @@ AD/models | definitions |
 - External documentation (including a description and a url) is now supported at various objects in the specification.
 - `responses` now support a default description for all responses that are not implicitly declared.
 - Headers can be described as part of the responses.
+- `description` fields now support [GFM (Github Flavored Markdown)](https://help.github.com/articles/github-flavored-markdown).
 
 ## What's Changed
 - Since Swagger 2.0 is now a single file (unless opted otherwise by the user), the name of the default hosted file has changes from `/api-docs` to `swagger.json`. There's no longer hierarchical directory structure.
@@ -52,6 +53,16 @@ AD/models | definitions |
 - Operation's `notes` field was renamed to `description`.
 - `allowMultiple` is replaced by `collectionFormat` to allow more flexibility in how multiple values are sent.
 - `responses` now support primitives and arrays as a return value.
+- `format` is now free-form and can support user-generated formats. The formats from 1.2 still exist, but new ones like "email", "uuid" and so on can be used as well.
+
+## Non-Schema Constraints
+
+Due to various limitations in json-schema, some parts of the Swagger Specification cannot be enforced by the schema. The following is a list of such constraints.
+
+- Parameter must be unique within their given container list level. This refers to [Path Item's parameters](#pathItemParameters) and [Operation's parameters](#operationParameters).
+- The restrictions of the `[required](#parameterRequired)` field are not enforced by the schema. Check the property's description for further details.
+- There must be at least one response defined in the [Responses Obejct](#responsesObject), including the `default` response. This does not include vendor extension definitions.
+- In the [Example Object](#exampleObject) there's no validation in the schema that the property names (the mime types) are valid as described by the object.
 
 ## TODO:
 - Add migration changes to `security` once the schema is available.
