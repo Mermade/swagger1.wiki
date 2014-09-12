@@ -11,6 +11,7 @@ The follow provide Swagger support to their software or services.
 * [Banckle](http://banckle.com/) - [docs](http://chat.banckle.com/api/v2.0/)
 * [Bench Accounting](https://bench.co/)
 * [Bitdango](https://bitdango.com/api)
+* [Bitmex](http://trade.bitmex.com/)
 * [Catch Software](http://catchsoftware.com/)
 * [Callfire](https://www.callfire.com/api-documentation/rest/version/1.1)
 * [Concur](https://developer.concur.com/)
