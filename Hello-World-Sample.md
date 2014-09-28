@@ -124,7 +124,7 @@ To run this static sample, we'll provide you with two options.
 
 Fire up whichever web server you favor, and serve the two static files. For ease of use, we've provided you with the sample files [here](https://github.com/wordnik/swagger-spec/tree/master/samples/helloworld/static).
 
-Once you have your web server up and running, go ahead and close [Swagger-UI](https://github.com/wordnik/swagger-ui). Follow the directions there on how to run it, and direct it at your `api-docs` file.
+Once you have your web server up and running, go ahead and clone [Swagger-UI](https://github.com/wordnik/swagger-ui). Follow the directions there on how to run it, and direct it at your `api-docs` file.
 
 ### Use the all-in-one package
 
