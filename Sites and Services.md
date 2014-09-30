@@ -17,6 +17,7 @@ The follow provide Swagger support to their software or services.
 * [Concur](https://developer.concur.com/)
 * [DreamFactory Services Platform&trade;](http://dreamfactorysoftware.github.io/)
 * [Elastic.io](http://www.elastic.io/)
+* [Espresso Logic](http://docs.espressologic.com/docs/live-api/api-docs/)
 * [GroupDocs](http://groupdocs.com/)
 * [Microsoft Azure](http://azure.microsoft.com/en-us/documentation/articles/api-management-howto-import-api/)
 * [Pivotal Gemfire](http://www.pivotal.io/big-data/pivotal-gemfire)
