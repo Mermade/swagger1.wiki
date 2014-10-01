@@ -69,7 +69,7 @@ In the simplest form, there are two fields that are required:
 
 ## The API Declaration
 
-The next step is to describe the API from the [Resource Listing](#resource-listing). For more an extended explanation of the API declaration, check out the relevant section in the [Swagger Specification](https://github.com/wordnik/swagger-spec/blob/master/versions/1.2.md#52-api-declaration).
+The next step is to describe the API from the [Resource Listing](#the-resource-listing). For more an extended explanation of the API declaration, check out the relevant section in the [Swagger Specification](https://github.com/wordnik/swagger-spec/blob/master/versions/1.2.md#52-api-declaration).
 
 Our API declaration would look as such:
 
@@ -122,14 +122,14 @@ To run this static sample, we'll provide you with two options.
 
 ### Serve the files on your 
 
-Fire up whichever web server you favor, and serve the two static files. For ease of use, we've provided you with the sample files [here](https://github.com/wordnik/swagger-spec/tree/master/samples/helloworld/static).
+Fire up whichever web server you favor, and serve the two static files. For ease of use, we've provided you with the sample files [here](https://github.com/wordnik/swagger-spec/tree/master/fixtures/v1.2/helloworld/static).
 
 Once you have your web server up and running, go ahead and clone [Swagger-UI](https://github.com/wordnik/swagger-ui). Follow the directions there on how to run it, and direct it at your `api-docs` file.
 
 ### Use the all-in-one package
 
 If you're familiar with [maven](http://maven.apache.org), we've provided you with an all-in-one package. This includes the static files, the Swagger-UI application and an instance of jetty to run it all together.
-Take a look [here](https://github.com/wordnik/swagger-spec/tree/master/samples/helloworld/server) and follow the instructions in the README.md.
+Take a look [here](https://github.com/wordnik/swagger-spec/tree/master/fixtures/v1.2/helloworld/server) and follow the instructions in the README.md.
 
 ## What next?
 
