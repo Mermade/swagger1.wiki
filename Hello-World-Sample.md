@@ -120,7 +120,7 @@ The `nickname` field is a unique name for the operation that must not include wh
 
 To run this static sample, we'll provide you with two options.
 
-### Serve the files on your 
+### Serve the files on your server
 
 Fire up whichever web server you favor, and serve the two static files. For ease of use, we've provided you with the sample files [here](https://github.com/wordnik/swagger-spec/tree/master/fixtures/v1.2/helloworld/static).
 
