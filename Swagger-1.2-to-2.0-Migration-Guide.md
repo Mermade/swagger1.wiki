@@ -2,6 +2,9 @@
 
 Swagger 1.2 (and previous versions) was made of two file types and Swagger 2.0 is made of one. To help seeing how fields were moved around, `RL` will be used to mark fields under the Resource Listing and `AD` will be used to mark fields under the API Declaration.
 
+### Swagger Converter utility
+[Swagger Converter](https://github.com/apigee-127/swagger-converter) Node.js utility will automatically convert 1.2 specs to version 2.0. 
+
 ### Field Migrations
 
 Since some properties and objects are structurally differnt between 1.2 and 2.0, the field migration table below does not necessarily give a 1:1 translation. Instead, it may point you in the right direction. The table is meant as a reference guide only.
