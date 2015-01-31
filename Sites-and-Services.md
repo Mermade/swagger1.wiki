@@ -4,6 +4,7 @@ The follow provide Swagger support to their software or services.
 * [3Scale Active Docs](http://3scale.net)
 * [API2Cart](http://dev.api2cart.com/)
 * [Apigee Smartdocs](http://apigee.com/docs/developer-services/content/using-smartdocs-document-apis)
+* [APIMATIC Codegen](http://apimatic.io)
 * [Apache Apollo](http://activemq.apache.org/apollo/)
 * [Apache Camel](http://camel.apache.org/swagger.html)
 * [AppNow](https://appnow.radarconline.com/)
