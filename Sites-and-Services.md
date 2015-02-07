@@ -37,6 +37,7 @@ The follow provide Swagger support to their software or services.
 
 ## Sites and Applications ##
 * [AppNow](https://appnow.radarconline.com)
+* [Eyefi](http://swagger.eyefi.com)
 * [Marvel Comics Developer Portal](http://developer.marvel.com/docs#!/public/)
 * [Kixeye](https://api.kixeye.com/api/v2/docs/)
 * [US Government](http://www.usa.gov/About/developer-resources/federal-agency-directory/interactivedoc.shtml)
