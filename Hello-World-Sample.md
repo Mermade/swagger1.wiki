@@ -98,7 +98,8 @@ Our API declaration would look as such:
         }
       ]
     }
-  ]
+  ],
+  "models": {}
 }
 ```
 
