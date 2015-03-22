@@ -1,3 +1,7 @@
+_Please note that this example is using Swagger version **1.2** while the latest version is **2.0**_
+
+***
+
 In this example we'll show you how to create your first Swagger Specification based files to describe a simple Hello World application. We'll then show you how to view those files using Swagger-UI. 
 
 Note that in this sample application, we are not conforming to a good API design but rather we present a very simple use case.
