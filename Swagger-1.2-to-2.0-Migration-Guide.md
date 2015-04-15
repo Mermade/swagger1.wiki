@@ -7,7 +7,7 @@ Swagger 1.2 (and previous versions) was made of two file types and Swagger 2.0 i
 
 ### Field Migrations
 
-Since some properties and objects are structurally differnt between 1.2 and 2.0, the field migration table below does not necessarily give a 1:1 translation. Instead, it may point you in the right direction. The table is meant as a reference guide only.
+Since some properties and objects are structurally different between 1.2 and 2.0, the field migration table below does not necessarily give a 1:1 translation. Instead, it may point you in the right direction. The table is meant as a reference guide only.
 
 Original Field | New Field | Additional Changes
 ---|---|---
