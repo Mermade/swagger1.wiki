@@ -35,7 +35,7 @@ The follow provide Swagger support to their software or services.
 * [Subledger](http://subledger.com/)
 * [Tibco API Exchange](http://www.tibco.com/products/automation/application-development/soa-governance/api-gateway)
 * [Wordnik](http://developer.wordnik.com)
-* [Nomos Software](http://http://nomos-software.com/developers)
+* [Nomos Software](http://nomos-software.com/developers)
 
 ## Sites and Applications ##
 * [AppNow](https://appnow.radarconline.com)
