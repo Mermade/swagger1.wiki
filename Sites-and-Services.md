@@ -26,6 +26,7 @@ The follow provide Swagger support to their software or services.
 * [Pivotal Gemfire](http://www.pivotal.io/big-data/pivotal-gemfire)
 * [Rubicon Project](http://www.rubiconproject.com/)
 * [REST United](http://restunited.com)
+* [Runscope API Monitoring and Testing](https://www.runscope.com)
 * [Sandbox](https://getsandbox.com)
 * [Sensr.net](https://sensr.net/)
 * [SnapLogic SwaggerSnap](http://video.snaplogic.com/fL5g/the-snaplogic-swagger-snap/)
