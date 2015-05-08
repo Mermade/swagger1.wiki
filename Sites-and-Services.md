@@ -30,7 +30,7 @@ The follow provide Swagger support to their software or services.
 * [Sandbox](https://getsandbox.com)
 * [Sensr.net](https://sensr.net/)
 * [SnapLogic SwaggerSnap](http://video.snaplogic.com/fL5g/the-snaplogic-swagger-snap/)
-* [SoapUI](http://smartbear.com/)
+* [SoapUI](http://smartbear.com/) - Support via a plugin which is not compatible with SoapUI 5.1 and later. See [Deprecated SoapUI Extension Plugins](http://www.soapui.org/extension-plugins/old-style-extensions/deprecated-extension-plugins.html).
 * [Strongloop](http://strongloop.com/)
 * [SubtleData](http://developers.subtledata.com/api/)
 * [Subledger](http://subledger.com/)
