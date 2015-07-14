@@ -37,6 +37,7 @@ The follow provide Swagger support to their software or services.
 * [Tibco API Exchange](http://www.tibco.com/products/automation/application-development/soa-governance/api-gateway)
 * [Wordnik](http://developer.wordnik.com)
 * [Nomos Software Jax-RS Server Generation](http://nomos-software.com/developers)
+* [Meruvian](http://www.meruvian.org) 
 
 ## Sites and Applications ##
 * [AppNow](https://appnow.radarconline.com)
