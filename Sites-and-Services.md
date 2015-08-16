@@ -1,5 +1,5 @@
 ## Service Providers and Infrastructure Providers ##
-The follow provide Swagger support to their software or services.
+The following provide Swagger support to their software or services.
 
 * [3Scale Active Docs](http://3scale.net)
 * [API2Cart](http://dev.api2cart.com/)
