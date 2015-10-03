@@ -2,6 +2,7 @@
 The following provide Swagger support to their software or services.
 
 * [3Scale Active Docs](http://3scale.net)
+* [SwaggerGo!](https://swaggergo.com)
 * [API2Cart](http://dev.api2cart.com/)
 * [Apigee Smartdocs](http://apigee.com/docs/developer-services/content/using-smartdocs-document-apis)
 * [APIMATIC Codegen](http://apimatic.io)
