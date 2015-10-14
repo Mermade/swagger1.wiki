@@ -39,6 +39,7 @@ The following provide Swagger support to their software or services.
 * [Wordnik](http://developer.wordnik.com)
 * [Nomos Software Jax-RS Server Generation](http://nomos-software.com/developers)
 * [Meruvian](http://www.meruvian.org) our work also in github.com/meruvian/yama take a look!
+* [Tyk Cloud](http://cloud.tyk.io) 
 
 ## Sites and Applications ##
 * [AppNow](https://appnow.radarconline.com)
