@@ -50,3 +50,4 @@ The following provide Swagger support to their software or services.
 * [NPR](https://api.composer.nprstations.org/v1/v1/api-docs/consumer)
 * [Klout](http://www.klout.com)
 * [IGN](http://www.ign.com)
+* [snapCX](https://snapcx.io/api/explorer)
