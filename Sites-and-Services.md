@@ -17,6 +17,7 @@ The following provide Swagger support to their software or services.
 * [Catch Software](http://catchsoftware.com/)
 * [Callfire](https://www.callfire.com/api-documentation/rest/version/1.1)
 * [Concur](https://developer.concur.com/)
+* [DataFire](https://datafire.io/)
 * [DreamFactory Services Platform&trade;](http://dreamfactorysoftware.github.io/)
 * [Elastic.io](http://www.elastic.io/)
 * [Espresso Logic](http://docs.espressologic.com/docs/live-api/api-docs/)
