@@ -42,7 +42,7 @@ Clients are available in any number of languages, making it very easy to quickly
 
 ### UI
 Finally, the Swagger UI serves a double-purpose as documentation and a way to enable developers to play around with the REST APIs without actually having to write any code.
-The default Swagger UI can be seen at the [pet store demo](http://petstore.swagger.wordnik.com/).
+The default Swagger UI can be seen at the [pet store demo](http://petstore.swagger.io).
 The default Swagger UI includes a box at the top of the screen for typing in the URL for any api-docs.
 Since the Swagger UI is completely dynamic, it will read in the api-docs from any site and render the API documentation and enable the calling of the REST APIs.
 The default Swagger UI can be installed through `npm install swagger-ui`, and the HTML templates can be modified to your liking.
