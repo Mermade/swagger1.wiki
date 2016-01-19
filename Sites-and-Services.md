@@ -43,7 +43,7 @@ The following provide Swagger support to their software or services.
 * [Tyk Cloud](http://cloud.tyk.io) 
 
 ## Sites and Applications ##
-* [AppNow](https://appnow.radarconline.com)
+* [Hivepod](https://www.hivepod.io)
 * [Eyefi](http://swagger.eyefi.com)
 * [Marvel Comics Developer Portal](http://developer.marvel.com/docs#!/public/)
 * [Kixeye](https://api.kixeye.com/api/v2/docs/)
