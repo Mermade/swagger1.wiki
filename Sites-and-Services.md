@@ -9,6 +9,8 @@ The following provide Swagger support to their software or services.
 * [Apache Apollo](http://activemq.apache.org/apollo/)
 * [Apache Camel](http://camel.apache.org/swagger.html)
 * [Api Spark](https://apispark.com/)
+* [Appcelerator](http://www.appcelerator.com/arrow)
+* [Axway](http://www.axway.com)
 * [Banckle](http://banckle.com/) - [docs](http://chat.banckle.com/api/v2.0/)
 * [Bench Accounting](https://bench.co/)
 * [Bitdango](https://bitdango.com/api)
