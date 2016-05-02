@@ -25,6 +25,7 @@ The following provide Swagger support to their software or services.
 * [Elastic.io](http://www.elastic.io/)
 * [Espresso Logic](http://docs.espressologic.com/docs/live-api/api-docs/)
 * [Evercam APIs for Cameras](http://www.evercam.io/develop/docs)
+* [Fabric8.io](http://fabric8.io)
 * [GroupDocs](http://groupdocs.com/)
 * [Hivepod](https://hivepod.io/)
 * [Mashape](https://www.mashape.com)
