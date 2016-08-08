@@ -21,7 +21,7 @@ The following provide Swagger support to their software or services.
 * [Concur](https://developer.concur.com/)
 * [Data2CRM.API](http://api.data2crm.com/docs/ref)
 * [DataFire](https://datafire.io/)
-* [DreamFactory Services Platform&trade;](http://dreamfactorysoftware.github.io/)
+* [DreamFactory Services Platform&trade](https://github.com/dreamfactorysoftware)
 * [Elastic.io](http://www.elastic.io/)
 * [Espresso Logic](http://docs.espressologic.com/docs/live-api/api-docs/)
 * [Evercam APIs for Cameras](http://www.evercam.io/develop/docs)
